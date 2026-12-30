@@ -1,11 +1,11 @@
-:root { --paper:#f5f6f4; --ink:#1e1c24; --muted:#64626c; --laal:#b0132b; --line:#dedcd6; color-scheme: light; }
-@media (prefers-color-scheme: dark) { :root { --paper:#16151a; --ink:#edebf0; --muted:#a3a1ab; --laal:#e8536a; --line:#36333e; color-scheme: dark; } }
+/* Colours and fonts from Bibaho. */
+:root { --paper:#f6f3f9; --ink:#1f1430; --muted:#675c7a; --plum:#3b1a66; --accent:#e2b54f; --head-bg:#2a1148; --head-ink:#f5ead2; color-scheme: light; }
+@media (prefers-color-scheme: dark) { :root { --paper:#0e0818; --ink:#f1eaf8; --muted:#a99cbd; --plum:#c9a8f2; --head-bg:#1a0b2e; color-scheme: dark; } }
 * { box-sizing: border-box; }
-body { margin:0; background:var(--paper); color:var(--ink); font:17px/1.6 system-ui,-apple-system,sans-serif; }
+body { margin:0; background:var(--paper); color:var(--ink); font:17px/1.6 Lato, 'Segoe UI', Helvetica, Arial, sans-serif; }
 main { max-width:40rem; margin:0 auto; padding:2.5rem 1rem 4rem; }
-h1 { font-size:1.9rem; margin:0 0 .25rem; }
+h1 { font-family:'Playfair Display', Georgia, serif; font-weight:500; font-size:2rem; margin:0 0 .25rem; }
 h2 { font-size:1.15rem; margin:2rem 0 .5rem; }
-p, li { color:var(--ink); }
 .muted { color:var(--muted); }
-a { color:var(--laal); }
-.band { height:10px; background:var(--laal); box-shadow:0 -3px 0 var(--paper), 0 -5px 0 #c8962a; }
+a { color:var(--plum); }
+.band { height:12px; background:var(--head-bg); box-shadow:inset 0 -3px 0 var(--accent); }
