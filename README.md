@@ -1,6 +1,6 @@
 # Bengali datasets
 
-Card data for **Shikhi**, an iPhone app for learning Bengali (letters, words, sentences and fill-the-gap exercises).
+Card data for **Learn for Bibaho**, an iPhone app for learning Bengali (letters, words, sentences and fill-the-gap exercises).
 
 - `v1/deck.json`: the current cards. The app downloads this at startup and keeps working offline with the copy it has.
 - `privacy.html`: the app's privacy policy.
